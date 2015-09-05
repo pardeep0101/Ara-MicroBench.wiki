@@ -28,5 +28,5 @@ data provided through the Android API.
 5. Identifying effective ways to characterize screen and antennas.
 
 Product:
-https://github.com/pardeep0101/Ara-MicroBench/blob/master/images/LabSetup.jpg
-https://github.com/pardeep0101/Ara-MicroBench/blob/master/images/SamsungS6-Motox-runningARAbenchmark.jpg
+![Lab setup](https://github.com/pardeep0101/Ara-MicroBench/blob/master/images/LabSetup.jpg)
+![App](https://github.com/pardeep0101/Ara-MicroBench/blob/master/images/SamsungS6-Motox-runningARAbenchmark.jpg)
