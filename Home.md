@@ -16,7 +16,7 @@ System evaluation using microbenchmarks.
 Evaluation using real Android applications.
 
 Activities :
-3. Micro-benchmark development
+Micro-benchmark development
 a. Extracted power profile provided by vendor, and use it to validate our
 findings
 b. CPU intensive micro benchmark (similar to Dhrystone) implemented,
@@ -28,4 +28,5 @@ data provided through the Android API.
 5. Identifying effective ways to characterize screen and antennas.
 
 Product:
-
+https://github.com/pardeep0101/Ara-MicroBench/blob/master/images/LabSetup.jpg
+https://github.com/pardeep0101/Ara-MicroBench/blob/master/images/SamsungS6-Motox-runningARAbenchmark.jpg
